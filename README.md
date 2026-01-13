@@ -3,8 +3,9 @@
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=databricks&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Status](https://img.shields.io/badge/Project-Complete-success)
+![Status](https://img.shields.io/badge/Status-Complete-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
+
 
 
 This project focuses on analyzing customer shopping behavior to identify key trends, extract valuable business insights, and present these findings through a comprehensive suite of tools including data processing notebooks, SQL queries, interactive dashboards, and formal reports. It provides a complete workflow from raw data to actionable business intelligence.
@@ -155,3 +156,4 @@ Contributions are welcome! If you have suggestions for improvements, new feature
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details (if applicable).
+
